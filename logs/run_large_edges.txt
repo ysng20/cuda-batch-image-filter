@@ -1,18 +1,18 @@
 GPU: NVIDIA L4 (compute 8.9, 58 SMs)
 Filter: edges | threshold: 60 | block: 32x32 | images: 8 | input: data/input_large
-[   1/8] large_00.pgm            1024x1024  kernel    0.063 ms | CPU check OK
-[   2/8] large_01.pgm            1024x1024  kernel    0.064 ms | CPU check OK
-[   3/8] large_02.pgm            1024x1024  kernel    0.063 ms | CPU check OK
+[   1/8] large_00.pgm            1024x1024  kernel    0.061 ms | CPU check OK
+[   2/8] large_01.pgm            1024x1024  kernel    0.061 ms | CPU check OK
+[   3/8] large_02.pgm            1024x1024  kernel    0.061 ms | CPU check OK
 [   4/8] large_03.pgm            1024x1024  kernel    0.063 ms | CPU check OK
-[   5/8] large_04.pgm            1024x1024  kernel    0.058 ms | CPU check OK
-[   6/8] large_05.pgm            1024x1024  kernel    0.063 ms | CPU check OK
-[   7/8] large_06.pgm            1024x1024  kernel    0.063 ms | CPU check OK
-[   8/8] large_07.pgm            1024x1024  kernel    0.056 ms | CPU check OK
+[   5/8] large_04.pgm            1024x1024  kernel    0.062 ms | CPU check OK
+[   6/8] large_05.pgm            1024x1024  kernel    0.060 ms | CPU check OK
+[   7/8] large_06.pgm            1024x1024  kernel    0.061 ms | CPU check OK
+[   8/8] large_07.pgm            1024x1024  kernel    0.062 ms | CPU check OK
 ---------------- Summary ----------------
 Images processed: 8 | failed: 0
 Total pixels: 8388608 (8.39 megapixels)
-Total GPU kernel time: 0.493 ms
-Kernel throughput: 17005.8 megapixels/s
-Wall time incl. file I/O: 1.10 s
+Total GPU kernel time: 0.492 ms
+Kernel throughput: 17056.7 megapixels/s
+Wall time incl. file I/O: 1.47 s
 CPU verification: 8/8 images matched (max diff 0)
 Output folder: data/output_large

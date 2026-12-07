@@ -3,4 +3,4 @@ data/*.gz
 data/input_large/
 data/output_large/
 proof/
-proof_of_execution.tar.gz
+*.tar.gz

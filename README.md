@@ -41,7 +41,7 @@ prove it is correct.
     data/input_small, data/output_small   small images before/after
 
 ## Requirements
-* NVIDIA GPU with the CUDA toolkit (`nvcc`). Tested in the Coursera lab.
+* NVIDIA GPU with the CUDA toolkit (`nvcc`). Tested in the Coursera lab (NVIDIA L4).
 * Python 3 (standard library only) for the data and preview scripts.
 * No other libraries needed.
 
